@@ -26,7 +26,7 @@ import google.generativeai as genai
 # CONFIGURATION
 # ============================================================================
 
-DATA_PATH = r"emails_preprocessed.csv"
+DATA_PATH = r"emails_preprocessed.csv"  
 MODEL_SAVE_PATH = "model_store/email_distilbert_hybrid_dynamic.pth"
 TOKENIZER_SAVE_DIR = "tokenizer_saved"
 MAX_LEN = 256
