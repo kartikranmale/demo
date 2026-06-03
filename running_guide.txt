@@ -1,0 +1,11 @@
+step 1: If new user run train.py first and then 
+uvicorn api.main_enhanced:app --reload
+if not new user directly uvicorn api.main_fixed:app --reload
+
+
+step 2: open new terminal and run
+python -m http.server 8080
+
+
+step 3: open browser and run
+http://localhost:8080/index.html

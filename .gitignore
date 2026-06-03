@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.pyc
+
+# Environment
+.env
+venv/
+.venv/
+
+# ML Models
+*.pth
+*.pt
+*.h5
+*.joblib
+*.pkl
+
+# HuggingFace cache
+model_cache/
+
+# Model storage
+model_store/
+
+# Credentials
+credentials.json
+
+# Logs
+*.log
+
+# Cache
+cache/
+
+# CSV outputs
+output.csv
